@@ -1,0 +1,20 @@
+name: ble_mqtt_relay
+description: Relays raw bytes between an ESP32 (BLE) and an MQTT broker.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: ^1.35.0
+  mqtt_client: ^10.2.0
+  flutter_foreground_task: ^8.10.0   # keep on 8.x; 9.x changed the TaskHandler API
+  permission_handler: ^11.3.1
+  shared_preferences: ^2.2.3
+  typed_data: ^1.4.0
+
+flutter:
+  uses-material-design: true
